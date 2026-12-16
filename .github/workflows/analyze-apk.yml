@@ -34,7 +34,7 @@ jobs:
           work = pathlib.Path("work")
           report, inventory, dexout, urlsout = [], [], [], set()
           text_ext = {".json",".js",".txt",".xml",".html",".htm",".properties",".ini",".cfg",".conf",".yaml",".yml",".md",".gradle",".kt",".java",".smali"}
-          url_re = re.compile(rb'https?://[A-Za-z0-9._~:/?#\[\]@!$&\'()*+,;=%-]+', re.I)
+          url_re = re.compile(rb"https?://[A-Za-z0-9._~:/?#\[\]@!$&'()*+,;=%-]+", re.I)
           printable_re = re.compile(rb'[ -~]{5,}')
 
           files = [p for p in root.iterdir() if p.is_file()]
